@@ -34,6 +34,7 @@ A disposable inbox that deletes itself after three minutes. The demo sleeps when
 
 | Project | What it does |
 | --- | --- |
+| [MediCare](https://github.com/variablePotato/microland_Hackathon) | Team hackathon app that helps older people take their medicine on time. I integrated the Android version, mobile interface and voice assistant. |
 | [BitMitra](https://github.com/its-ap0503/SIH_NEW2025) · [live](https://bitmitra.vercel.app/) | Campus helper that answers in 5 languages. I led the team to 5th place in our college round. |
 | [ConvertX](https://github.com/its-ap0503/ConvertX-The-Ultimate-Converter) | Converts between PDF, Word and text files. |
 | [File Organiser](https://github.com/its-ap0503/File-Organiser-Script) | Sorts a messy folder into 10 categories, with no dependencies. |
