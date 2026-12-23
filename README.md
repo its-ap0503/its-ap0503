@@ -30,12 +30,6 @@ A disposable inbox that deletes itself after three minutes. The demo sleeps when
 
 `Flask` `Redis` `Cloudflare Workers` `JavaScript`
 
-### [MediCare](https://github.com/variablePotato/microland_Hackathon) · team hackathon project
-
-An app that helps older people take the right medicine at the right time. I integrated the Android version, the mobile interface and the native voice assistant.
-
-`React` `TypeScript` `Capacitor` `Supabase`
-
 ### Smaller things
 
 | Project | What it does |
