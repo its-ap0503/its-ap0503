@@ -46,11 +46,11 @@ An app that helps older people take the right medicine at the right time. I inte
 
 ## What I work with
 
-- **Languages:** Python, C++, JavaScript, Go, Bash
+- **Languages:** Python, C++, JavaScript, Bash
 - **Backend:** FastAPI, Flask, REST APIs, webhooks, background jobs
-- **Data:** Redis, PostgreSQL, MongoDB
+- **Data:** Redis, PostgreSQL
 - **Infrastructure:** Docker, Linux, Cloudflare Workers, Git
-- **Also used:** React, Node.js, Express, Django
+- **Next to learn:** Go, Node.js, Express, Django, MongoDB
 
 ## Education
 
