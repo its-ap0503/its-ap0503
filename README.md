@@ -1,125 +1,79 @@
-<div align="center">
+<img src="assets/banner.svg" width="100%" alt="Alok Pandey, backend developer. A portrait of Alok drawn entirely in binary digits.">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Alok%20Pandey&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Systems%20Thinker%20%7C%20Open%20Source%20Enthusiast&descAlignY=58&descAlign=50)
+I'm a final-year computer science student at BIT Mesra who likes the part of an app nobody sees: the queue, the cache, the webhook, and what happens when one of them falls over. I'm looking for a **software engineering internship or full-time role**.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+systems+that+scale+%F0%9F%9A%80;Python+%2B+Golang+backend+developer;Serverless+%7C+Event-driven+%7C+Edge+computing;Clean+code.+Fast+execution.+No+fluff.)](https://git.io/typing-svg)
+[Email](mailto:alokpandey.bitm@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alokpandey05) · [X](https://x.com/pandeyalok05)
 
-<p align="center">
-  <a href="https://github.com/its-ap0503">
-    <img src="https://komarev.com/ghpvc/?username=its-ap0503&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile Views" />
-  </a>
-  <a href="https://github.com/its-ap0503?tab=followers">
-    <img src="https://img.shields.io/github/followers/its-ap0503?label=Followers&style=flat-square&color=7c3aed" alt="Followers" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Cloud-7c3aed?style=flat-square" />
-  <img src="https://img.shields.io/badge/Lives-India-7c3aed?style=flat-square" />
-</p>
+## Things I've built
 
-</div>
+### [Summer-Rise](https://github.com/its-ap0503/Summer-Rise-Youtube-Video-Summariser) · [try it live](https://summer-rise.techwithap.site)
 
----
+Paste a YouTube lecture and get timestamped notes you can click, plus a quiz. It handles anything from a 5-minute explainer to a 6-hour course.
 
-## 🧠 About Me
+<img src="assets/summer-rise.svg" width="100%" alt="A 3-hour lecture is split into 15 parts of 12 minutes, summarised 8 at a time, then combined into timestamped notes and a quiz.">
+
+- **The hard part:** a 3-hour transcript fits into one AI request, but the answer doesn't fit back out. So the work runs as a background job that splits the lecture, summarises the parts in parallel and combines them.
+- **Fifty people, one job:** a Redis lock means the same link pasted many times is only processed once.
+- **It bends before it breaks:** if Redis goes down, summaries still work, just without the fast path.
+
+`FastAPI` `Redis` `PostgreSQL` `Gemini` `pytest`
+
+### [MailFlow](https://github.com/its-ap0503/Tempmail-MailFlow) · [try it live](https://tempmail-mailflow.onrender.com)
+
+A disposable inbox that deletes itself after three minutes. The demo sleeps when nobody is using it, so give it a minute to wake up.
+
+<img src="assets/mailflow.svg" width="100%" alt="An email goes to a Cloudflare Worker, then a Flask webhook that checks a secret, then Redis for 180 seconds, then the browser.">
+
+- **No mail server to run:** a Cloudflare Worker catches the email and hands the raw message to a Flask webhook.
+- **No clean-up code:** Redis expires each inbox by itself, so there is nothing to sweep and nothing left behind.
+- **Closed by default:** the webhook checks a shared secret in constant time and turns away mail for expired inboxes before parsing it.
+
+`Flask` `Redis` `Cloudflare Workers` `JavaScript`
+
+### [MediCare](https://github.com/variablePotato/microland_Hackathon) · team hackathon project
+
+An app that helps older people take the right medicine at the right time. I integrated the Android version, the mobile interface and the native voice assistant.
+
+`React` `TypeScript` `Capacitor` `Supabase`
+
+### Smaller things
+
+| Project | What it does |
+| --- | --- |
+| [BitMitra](https://github.com/its-ap0503/SIH_NEW2025) · [live](https://bitmitra.vercel.app/) | Campus helper that answers in 5 languages. I led the team to 5th place in our college round. |
+| [ConvertX](https://github.com/its-ap0503/ConvertX-The-Ultimate-Converter) | Converts between PDF, Word and text files. |
+| [File Organiser](https://github.com/its-ap0503/File-Organiser-Script) | Sorts a messy folder into 10 categories, with no dependencies. |
+
+## What I work with
+
+- **Languages:** Python, C++, JavaScript, Go, Bash
+- **Backend:** FastAPI, Flask, REST APIs, webhooks, background jobs
+- **Data:** Redis, PostgreSQL, MongoDB
+- **Infrastructure:** Docker, Linux, Cloudflare Workers, Git
+- **Also used:** React, Node.js, Express, Django
+
+## Education
+
+**B.Tech, Computer Science and Engineering**, Birla Institute of Technology, Mesra (2023 to 2027)<br>
+**C++ Essentials 1**, Cisco Networking Academy, May 2026 ([credential](https://www.credly.com/badges/e8147484-6db0-491f-8064-95cf66dc2cee))
+
+<details>
+<summary><b>Psst: my face says something</b></summary>
+<br>
+
+The 0s and 1s in my portrait aren't random. They are ASCII, eight bits to a letter, read left to right. Run this in a clone of [this repo](https://github.com/its-ap0503/its-ap0503) to read them:
 
 ```python
-class Developer:
-    def __init__(self):
-        self.name = "Alok Pandey"
-        self.role = "Backend Developer"
-        self.languages = ["Python", "C++", "Golang"]
-        self.backend = ["Flask", "REST APIs", "Webhooks"]
-        self.infra = ["Redis", "Cloudflare Workers", "Docker"]
-        self.interests = [
-            "Event-driven architecture",
-            "Serverless & edge computing",
-            "Distributed systems",
-            "Open source",
-        ]
-        self.current_focus = "Building serverless, event-driven backend systems"
+import re
 
-    def say_hello(self):
-        print(f"Hello World! I'm {self.name} 👋")
+svg = open("assets/banner.svg", encoding="utf-8").read()
+cells = {}
+for path in re.findall(r'<path class="b\d" d="([^"]+)"', svg):
+    for x, y, shape in re.findall(r"M([\d.]+) ([\d.]+)([vh])", path):
+        cells[round((float(y) - 0.55) / 3.9), float(x)] = "1" if shape == "v" else "0"
 
-
-if __name__ == "__main__":
-    me = Developer()
-    me.say_hello()
+bits = "".join(cells[k] for k in sorted(cells))
+print(bytes(int(bits[i:i + 8], 2) for i in range(0, len(bits) // 8 * 8, 8)).decode())
 ```
 
-- 🔧 I build **backend systems** with Flask, REST APIs, and webhook-driven pipelines
-- ⚡ Into **event-driven & serverless architecture** — Cloudflare Workers, edge compute, async processing
-- 🗄️ Comfortable wiring up **Redis** for fast, ephemeral, TTL-based storage
-- 🌱 Currently deep in **email infrastructure**: DNS/MX routing, RFC 822 parsing, webhook security
-- 💬 Ask me about **Backend**, **Python**, or **C++** — I love talking code
-- 📫 Reach me at: **alokpandey.bitm@gmail.com**
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-[![My Skills](https://skillicons.dev/icons?i=python,cpp,go,js,html,css&theme=dark)](https://skillicons.dev)
-
-### Backend & Infra
-[![My Skills](https://skillicons.dev/icons?i=flask,fastapi,redis,cloudflare,docker,postgres,linux&theme=dark)](https://skillicons.dev)
-
-### Tools
-[![My Skills](https://skillicons.dev/icons?i=git,bash,vscode,vim&theme=dark)](https://skillicons.dev)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=its-ap0503&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&bg_color=0d0d0d" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=its-ap0503&theme=midnight-purple&hide_border=true&background=0d0d0d" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=its-ap0503&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d0d0d&langs_count=6" />
-
-</div>
-
----
-
-## 🚀 Featured Project
-
-<div align="center">
-
-**Tempmail-MailFlow** — a disposable email service built on a serverless, event-driven pipeline:
-Cloudflare Email Routing intercepts inbound mail → a Cloudflare Worker forwards the raw RFC 822
-message to a Flask backend via an authenticated webhook → the backend parses MIME headers and
-persists messages in Redis → the frontend polls for new mail in near real time.
-
-<p>
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white" />
-</p>
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alokpandey05)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alokpandey.bitm@gmail.com)[
-[![X](https://img.shields.io/twitter/follow/:user?link=https://x.com/pandeyalok05)](https://x.com/pandeyalok05)]
-
-
-</div>
-
----
-
-<div align="center">
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer)
-
-</div>
+</details>
