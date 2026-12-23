@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Alok Pandey, backend developer. A portrait of Alok drawn entirely in binary digits.">
 
-I'm a final-year computer science student at BIT Mesra who likes the part of an app nobody sees: the queue, the cache, the webhook, and what happens when one of them falls over. I'm looking for a **software engineering internship or full-time role**.
+I'm a final-year computer science student at BIT Mesra who likes the part of an app nobody sees: the queue, the cache, the webhook, and what happens when one of them falls over. I'm **open to learning and to good opportunities**, whether that's a software engineering internship or a full-time role.
 
 [Email](mailto:alokpandey.bitm@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alokpandey05) · [X](https://x.com/pandeyalok05)
 
