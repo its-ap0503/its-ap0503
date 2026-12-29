@@ -44,7 +44,7 @@ I built it with Claude as my AI coding partner.
 
 `TypeScript` `React` `three.js` `Electron` `C` `WebGPU`
 
-### Solar System Simulator · code and downloads coming soon
+### [Solar System Simulator](https://github.com/its-ap0503/solar-system-simulator) · [download for Windows, Mac or Linux](https://github.com/its-ap0503/solar-system-simulator#download)
 
 A real-time solar system for Windows, Mac and Linux where nothing runs on rails. 52 bodies pull on each other with their real masses, so you can drop in a black hole and watch everything react.
 
