@@ -30,6 +30,20 @@ A disposable inbox that deletes itself after three minutes. The demo sleeps when
 
 `Flask` `Redis` `Cloudflare Workers` `JavaScript`
 
+### [House Design Studio](https://github.com/its-ap0503/house-design-studio) · [download for Windows](https://github.com/its-ap0503/house-design-studio/releases/latest)
+
+A free, open-source Windows app that takes a house from floor plan to structure, blueprints and photoreal pictures. Start from one of 1,060 furnished homes or an empty plot.
+
+<img src="assets/house-design-studio.webp" width="100%" alt="House Design Studio with a furnished floor plan on the left and the same house in 3D on the right.">
+
+- **Structure in one press:** it sets out columns, beams, slabs and footings, then checks them against Indian, American or European codes. These are early estimates, so an engineer still has to confirm them.
+- **Pictures without a graphics card:** its own path tracer is written in C and runs as WebAssembly, with a WebGPU version for PCs that have a card.
+- **Nothing leaves the PC:** no account, no tracking, and it works offline.
+
+I built it with Claude as my AI coding partner.
+
+`TypeScript` `React` `three.js` `Electron` `C` `WebGPU`
+
 ### Smaller things
 
 | Project | What it does |
