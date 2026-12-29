@@ -44,6 +44,20 @@ I built it with Claude as my AI coding partner.
 
 `TypeScript` `React` `three.js` `Electron` `C` `WebGPU`
 
+### Solar System Simulator · code and downloads coming soon
+
+A real-time solar system for Windows, Mac and Linux where nothing runs on rails. 52 bodies pull on each other with their real masses, so you can drop in a black hole and watch everything react.
+
+<img src="assets/solar-system-simulator.webp" width="100%" alt="A black hole in the simulator, with its glowing disc bent over the top by gravity.">
+
+- **Checked against real data:** after 10 simulated years, Earth is within 600 km of its position in NASA/JPL's DE421 data. That is less than a tenth of Earth's radius.
+- **Einstein included:** Mercury's orbit shifts by 42.98 arcseconds a century, as general relativity predicts.
+- **Runs on ordinary PCs:** a graphics card gives the sharpest picture, but it works without one.
+
+I brought the idea and set the direction, and Claude wrote the C++. Milky Way image by Axel Mellinger.
+
+`C++17` `OpenGL` `CMake`
+
 ### Smaller things
 
 | Project | What it does |
